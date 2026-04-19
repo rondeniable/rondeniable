@@ -1,4 +1,4 @@
-# rondeniable
+# notion-todo-search
 
 A one-shot Python agent, built on the Claude Agent SDK, that scans recent Notion
 meeting notes and extracts action items assigned to Ron. Read-only: it prints a
@@ -65,7 +65,7 @@ exec python main.py
 Then in `crontab -e`, run every weekday at 8am and append output to a log:
 
 ```
-0 8 * * 1-5 /path/to/rondeniable/run.sh >> /path/to/rondeniable/action-items.log 2>&1
+0 8 * * 1-5 /path/to/rondeniable/agents/notion-todo-search/run.sh >> /path/to/rondeniable/agents/notion-todo-search/action-items.log 2>&1
 ```
 
 ## Next
